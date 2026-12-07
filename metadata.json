@@ -1,0 +1,6 @@
+{
+  "name": "VoltNest – Home Electrical & Plumbing Solutions",
+  "description": "Reliable home electrical, plumbing, inverter, and household repair services with online service booking and direct customer enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
